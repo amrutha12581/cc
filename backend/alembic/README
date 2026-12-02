@@ -1,0 +1,1 @@
+﻿Database migration scripts are managed with Alembic. Run `alembic revision --autogenerate -m "description"` after defining models, then `alembic upgrade head`.

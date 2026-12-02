@@ -1,0 +1,13 @@
+*.sh text eol=lf
+*.bat text eol=crlf
+*.md text eol=lf
+Makefile text eol=lf
+*.py text eol=lf
+*.mako text eol=lf
+*.ini text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.css text eol=lf
+*.html text eol=lf
