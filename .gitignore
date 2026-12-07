@@ -25,6 +25,7 @@ data/credential_slips.pdf
 data/generated_credentials_*.xlsx
 data/generated_credentials_*.pdf
 data/college_data.xlsx
+data/credential_slips_*.pdf
 *.db
 *.sqlite
 *.sqlite3
